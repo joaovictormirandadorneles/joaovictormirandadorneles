@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://joaovictormirandadorneles.github.io/">
-    <img src="https://raw.githubusercontent.com/joaovictormirandadorneles/joaovictormirandadorneles/main/mk.png" alt="Portfólio Mortal Kombat - Joao Victor" width="100%" />
+    <img src="https://raw.githubusercontent.com/joaovictormirandadorneles/joaovictormirandadorneles/main/mk.gif" alt="Portfólio Mortal Kombat - Joao Victor" width="100%" />
   </a>
 
   <br/><br/>
